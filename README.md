@@ -43,13 +43,13 @@ LiDAR 特徵 ────────┘
 第二種架構進一步導入 Multi-Head Attention，讓 RGB 與 LiDAR 特徵透過雙向注意力機制進行資訊交互。
 
 主要處理流程：
-'''text
+
 使用獨立的 CNN Encoder 擷取 RGB 與 LiDAR 特徵。
 將特徵圖轉換為 Token 序列。
 執行 RGB-to-LiDAR Cross-Attention。
 執行 LiDAR-to-RGB Cross-Attention。
 聚合融合後的特徵，並透過預測頭輸出控制相關數值。
-'''
+
 模型流程：
 ```text
 RGB 影像                         LiDAR 輸入
