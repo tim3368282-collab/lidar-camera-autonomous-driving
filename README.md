@@ -189,6 +189,7 @@ Cross-Modal Attention：0.084591
 在本次實驗設定下，Cross-Modal Attention 的最佳 Validation Loss 優於 Feature Concatenation。不過，單次實驗的最佳 Validation Loss 尚不足以證明注意力架構具有穩定且普遍的效能優勢，後續仍需要透過多次實驗及獨立測試集進一步驗證。
 
 五、後續研究方向
+
 完整模型評估： 建立 Training、Validation 與 Testing 三階段的完整評估流程。
 模型效能比較： 在一致的實驗條件下，進一步比較 Feature Concatenation 與 Cross-Modal Attention。
 預測誤差分析： 使用 MAE、RMSE 等指標評估不同控制訊號的預測誤差。
@@ -202,7 +203,7 @@ Cross-Modal Attention：0.084591
 rgb_lidar_autonomous_driving.ipynb
 
 包含以下內容：
-
+```text
 RGB 與 LiDAR 資料處理。
 CNN Encoder 模型實作。
 Feature Concatenation 融合架構。
@@ -210,6 +211,8 @@ Bidirectional Cross-Modal Attention 融合架構。
 模型訓練與 Validation 流程。
 Early Stopping 與最佳模型儲存。
 兩種融合架構的實驗結果比較。
+```
+
 七、目前限制
 
 本專案目前仍屬於多模態深度學習模型的實驗性研究，現階段成果具有以下限制：
