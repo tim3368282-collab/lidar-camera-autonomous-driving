@@ -23,19 +23,7 @@ RGB-LiDAR 多模態融合之自動駕駛控制預測
 此模型使用兩個獨立的 CNN Encoder，分別處理 RGB 影像與 LiDAR 輸入，取得各自的特徵表示，再透過串接與全連接層進行融合，最後輸出三個控制相關預測值。
 
 模型流程：
-```text
-RGB 影像
-   ↓
-CNN Encoder
-   ↓
-RGB 特徵 ─────────┐
-                  ├→ 特徵串接 → 全連接層 → 控制預測
-LiDAR 輸入 ───────┤
-   ↓              │
-CNN Encoder       │
-   ↓              │
-LiDAR 特徵 ────────┘
-```
+![feature_concatenation](feature_concatenation.png)
 
 此架構作為基準模型，用於建立多模態特徵融合的初步實作。
 
