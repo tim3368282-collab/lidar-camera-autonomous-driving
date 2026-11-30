@@ -42,13 +42,13 @@ LiDAR 特徵 ────────┘
 第二種架構進一步導入 Multi-Head Attention，讓 RGB 與 LiDAR 特徵透過雙向注意力機制進行資訊交互。
 
 主要處理流程：
-
+'''text
 使用獨立的 CNN Encoder 擷取 RGB 與 LiDAR 特徵。
 將特徵圖轉換為 Token 序列。
 執行 RGB-to-LiDAR Cross-Attention。
 執行 LiDAR-to-RGB Cross-Attention。
 聚合融合後的特徵，並透過預測頭輸出控制相關數值。
-
+'''
 模型流程：
 ```text
 RGB 影像                         LiDAR 輸入
@@ -82,12 +82,14 @@ RGB Tokens                      LiDAR Tokens
 本架構為跨模態融合的實驗性實作，目的在於探索注意力機制於不同感測器特徵整合上的應用。
 
 三、使用技術
+'''text
 程式語言： Python
 深度學習框架： PyTorch
 特徵擷取： Convolutional Neural Network（CNN）
 特徵融合： Feature Concatenation
 注意力機制： Multi-Head Attention、Cross-Modal Attention
 應用領域： 自動駕駛、多模態深度學習、感測器融合
+'''
 四、初步訓練結果
 
 跨模態注意力模型目前的訓練 Loss 如下：
