@@ -10,9 +10,9 @@ RGB-LiDAR 多模態融合之自動駕駛控制預測
 
 本專案實作兩種不同的多模態特徵融合架構：
 
-特徵串接模型（Feature Concatenation）：分別擷取 RGB 與 LiDAR 特徵，再透過特徵串接進行融合。
+模型一：特徵串接模型（Feature Concatenation）：分別擷取 RGB 與 LiDAR 特徵，再透過特徵串接進行融合。
 
-跨模態注意力模型（Cross-Modal Attention）：利用雙向多頭注意力機制，讓 RGB 與 LiDAR 特徵彼此交換資訊。
+模型二：跨模態注意力模型（Cross-Modal Attention）：利用雙向多頭注意力機制，讓 RGB 與 LiDAR 特徵彼此交換資訊。
 
 本專案希望透過不同的特徵融合方式，探索視覺資訊與空間感測資訊整合於自動駕駛控制預測的可行性。
 
