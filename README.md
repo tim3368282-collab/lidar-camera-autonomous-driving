@@ -189,7 +189,7 @@ Cross-Modal Attention：0.084591
 在本次實驗設定下，Cross-Modal Attention 的最佳 Validation Loss 優於 Feature Concatenation。不過，單次實驗的最佳 Validation Loss 尚不足以證明注意力架構具有穩定且普遍的效能優勢，後續仍需要透過多次實驗及獨立測試集進一步驗證。
 
 五、後續研究方向
-
+```text
 完整模型評估： 建立 Training、Validation 與 Testing 三階段的完整評估流程。
 模型效能比較： 在一致的實驗條件下，進一步比較 Feature Concatenation 與 Cross-Modal Attention。
 預測誤差分析： 使用 MAE、RMSE 等指標評估不同控制訊號的預測誤差。
@@ -197,6 +197,7 @@ Cross-Modal Attention：0.084591
 注意力機制分析： 探討不同 Attention Head 數量、Token 數量與位置編碼對模型效能的影響。
 計算成本比較： 分析不同融合架構的訓練時間、推論速度與模型參數量。
 結果視覺化： 將預測控制訊號與 Ground Truth 進行比較，分析不同駕駛情境下的預測誤差。
+```
 
 六、專案檔案
 
