@@ -228,10 +228,10 @@ Early Stopping 與最佳模型儲存。
 八、專案目標與成果
 
 本專案透過 PyTorch 實作 RGB 與 LiDAR 多模態感測器融合，並建立兩種不同的深度學習架構：
-
+```text
 Feature Concatenation：透過特徵串接完成多模態資訊融合。
 Cross-Modal Attention：透過雙向多頭注意力機制進行跨模態特徵交互。
-
+```
 透過一致的實驗條件進行模型訓練與驗證，初步比較兩種融合方法在控制預測任務上的表現。
 
 本次實驗中，Cross-Modal Attention 取得較低的最佳 Validation Loss（0.084591），相較於 Feature Concatenation（0.101129）約降低 16.36%。
