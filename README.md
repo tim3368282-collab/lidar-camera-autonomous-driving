@@ -168,19 +168,19 @@ Cross-Modal Attention：0.084591
 
 從目前的實驗結果可以觀察到：
 
-1.兩種模型皆能有效降低 Training Loss
+ 1.兩種模型皆能有效降低 Training Loss
 
 隨著訓練進行，兩種模型的 Training Loss 均呈現下降趨勢，表示模型逐漸學習訓練資料中的特徵與控制訊號之間的關係。
 
-2.Cross-Modal Attention 取得較低的 Validation Loss
+ 2.Cross-Modal Attention 取得較低的 Validation Loss
 
 跨模態注意力模型的最低 Validation Loss 為 0.084591，相較於特徵串接模型的 0.101129 約降低 16.36%。
 
-3.兩種模型皆出現訓練與驗證誤差差距
+ 3.兩種模型皆出現訓練與驗證誤差差距
 
 兩種模型的 Training Loss 持續下降，但 Validation Loss 並未同步下降，顯示模型可能存在過度擬合（Overfitting）的情況。
 
-4.跨模態注意力具有進一步研究價值
+ 4.跨模態注意力具有進一步研究價值
 
 雙向 Cross-Attention 能夠讓 RGB 與 LiDAR 特徵進行資訊交互。在本次實驗中，該架構取得較低的最佳 Validation Loss，顯示跨模態注意力是一種值得進一步探索的融合方法。
 
