@@ -129,7 +129,6 @@ Epoch	Training Loss	Validation Loss
 Best Epoch：4
 Best Train Loss：0.031556
 Best Validation Loss：0.101129
-Saved Model：best_model.pth
 ```
 4.2 模型二：Cross-Modal Attention
 
@@ -151,9 +150,8 @@ Epoch	Training Loss	Validation Loss
 最佳訓練結果：
 ```text
 Best Epoch：6
+Train Loss: 0.006047
 Best Validation Loss：0.084591
-Saved Model：best_model.pth
-Last Checkpoint：last_checkpoint.pth
 ```
 4.3 兩種模型比較
 
