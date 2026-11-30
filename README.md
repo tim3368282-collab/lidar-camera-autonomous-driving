@@ -157,7 +157,6 @@ Best Validation Loss：0.084591
 
 以兩種模型訓練期間取得的最低 Validation Loss 作為比較依據：
 ```text
-
 Feature Concatenation：0.101129
 Cross-Modal Attention：0.084591
 ```
