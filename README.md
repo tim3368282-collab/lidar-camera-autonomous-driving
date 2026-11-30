@@ -201,7 +201,9 @@ Cross-Modal Attention：0.084591
 
 六、專案檔案
 
-rgb_lidar_autonomous_driving.ipynb
+模型一：autonomous_driving_feature_concatenation.ipynb
+
+模型二：autonomous_driving_cross-attention.ipynb
 
 包含以下內容：
 ```text
