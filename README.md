@@ -158,8 +158,8 @@ Cross-Modal Attention：0.084591
 五、後續研究方向
 ```text
 完整模型評估： 建立 Training、Validation 與 Testing 三階段的完整評估流程。
-模型效能比較： 在一致的實驗條件下，進一步比較 Feature Concatenation 與 Cross-Modal Attention。
-預測誤差分析： 使用 MAE、RMSE 等指標評估不同控制訊號的預測誤差。
+模型效能比較： Testing在一致的實驗條件下，進一步比較 Feature Concatenation 與 Cross-Modal Attention。
+預測誤差分析： Testing使用 MAE、RMSE 等指標評估不同控制訊號的預測誤差。
 過度擬合改善： 探討 Dropout、Weight Decay、Data Augmentation 等方法對模型泛化能力的影響。
 注意力機制分析： 探討不同 Attention Head 數量、Token 數量與位置編碼對模型效能的影響。
 計算成本比較： 分析不同融合架構的訓練時間、推論速度與模型參數量。
