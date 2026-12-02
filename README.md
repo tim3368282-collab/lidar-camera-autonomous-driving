@@ -1,5 +1,6 @@
 # lidar-camera-autonomous-driving
-RGB and LiDAR sensor fusion for autonomous driving control prediction using PyTorch.
+RGB and LiDAR sensor fusion for autonomous driving control prediction
+
 RGB-LiDAR 多模態融合之自動駕駛控制預測
 
 使用 PyTorch 實作 RGB 影像與 LiDAR 資訊融合，探索多模態深度學習於自動駕駛控制預測的應用。
