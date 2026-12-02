@@ -31,7 +31,7 @@ RGB-LiDAR 多模態融合之自動駕駛控制預測
 
 模型二：跨模態注意力融合（Cross-Modal Attention）
 
-第二種架構進一步導入 Multi-Head Attention，讓 RGB 與 LiDAR 特徵透過雙向注意力機制進行資訊交互。
+第二種架構進一步導入 Cross-Modal Attention，讓 RGB 與 LiDAR 特徵透過雙向注意力機制進行資訊交互。
 
 主要處理流程：
 
